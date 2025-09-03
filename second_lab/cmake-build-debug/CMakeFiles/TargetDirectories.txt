@@ -1,0 +1,3 @@
+/Users/el.rustamov/CLionProjects/second_lab/cmake-build-debug/CMakeFiles/second_lab.dir
+/Users/el.rustamov/CLionProjects/second_lab/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/el.rustamov/CLionProjects/second_lab/cmake-build-debug/CMakeFiles/rebuild_cache.dir
